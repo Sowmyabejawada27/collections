@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="4676551583903210dd765a55eeaad324" extends="sys_import_set_row" label="Activies collection" max_length="40" name="x_1734405_collec_1_activies_collection" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Notes" label="Notes" max_length="43" name="u_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Vehicle_ID" label="Vehicle_ID" max_length="40" name="u_vehicle_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Activity_Type" label="Activity_Type" max_length="40" name="u_activity_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Transaction_ID" label="Transaction_ID" max_length="40" name="u_transaction_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Activity_Date (I)" label="Activity_Date (I)" max_length="40" name="u_activity_date__i_" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Transaction_ID (G)" label="Transaction_ID (G)" max_length="40" name="u_transaction_id__g_" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Vehicle_ID (F)" label="Vehicle_ID (F)" max_length="40" name="u_vehicle_id__f_" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Activity_Type (H)" label="Activity_Type (H)" max_length="40" name="u_activity_type__h_" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Activity_Date" label="Activity_Date" max_length="40" name="u_activity_date" type="string"/>
+    </element>
+</database>

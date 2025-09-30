@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f49f54238348b210dd765a55eeaad311" extends="sys_import_set_row" label="Owners" max_length="40" name="x_1734405_collec_1_owners" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Vehicle Number" label="Vehicle Number" max_length="40" name="u_vehicle_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Total Amount" label="Total Amount" max_length="40" name="u_total_amount" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Type of Ownership" label="Type of Ownership" max_length="40" name="u_type_of_ownership" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Email" label="Email" max_length="40" name="u_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Vehicle Owner Name" label="Vehicle Owner Name" max_length="40" name="u_vehicle_owner_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Address" label="Address" max_length="40" name="u_address" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phone Number" label="Phone Number" max_length="40" name="u_phone_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Vehicle Type" label="Vehicle Type" max_length="40" name="u_vehicle_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Registered State" label="Registered State" max_length="40" name="u_registered_state" type="string"/>
+    </element>
+</database>

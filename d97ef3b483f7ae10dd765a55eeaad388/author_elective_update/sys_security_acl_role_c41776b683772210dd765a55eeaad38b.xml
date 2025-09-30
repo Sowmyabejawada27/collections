@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 09:08:33</sys_created_on>
+        <sys_id>c41776b683772210dd765a55eeaad38b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1734405_collec_1_customers.x_1734405_collec_1.admin</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_security_acl display_value="x_1734405_collec_1_customers">0c1776b683772210dd765a55eeaad378</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_c41776b683772210dd765a55eeaad38b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 09:08:33</sys_updated_on>
+        <sys_user_role display_value="x_1734405_collec_1.admin" name="x_1734405_collec_1.admin">e97e37b483f7ae10dd765a55eeaad31b</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_security_acl_role_c41776b683772210dd765a55eeaad38b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 09:08:33</sys_created_on><sys_id>c41776b683772210dd765a55eeaad38b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1734405_collec_1_customers.x_1734405_collec_1.admin</sys_name><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_security_acl display_value="x_1734405_collec_1_customers">0c1776b683772210dd765a55eeaad378</sys_security_acl><sys_update_name>sys_security_acl_role_c41776b683772210dd765a55eeaad38b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 09:08:33</sys_updated_on><sys_user_role display_value="x_1734405_collec_1.admin" name="x_1734405_collec_1.admin">e97e37b483f7ae10dd765a55eeaad31b</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>100702487</payload_hash>
+        <record_name>x_1734405_collec_1_customers.x_1734405_collec_1.admin</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 09:08:33</sys_created_on>
+        <sys_id>481776b683772210dd765a55eeaad390</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1992dbbe7a00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 09:08:33</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>4c1776b6347722101b322894ace0e28f</update_guid>
+        <update_guid_history>4c1776b6347722101b322894ace0e28f:100702487</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1734405_collec_1_customers.x_1734405_collec_1.admin">fddb0b7c830c3210dd765a55eeaad319</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-15 15:47:11</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>19196ab963a1424d98f162e0f7e671d1</sys_id>
+        <sys_metadata>c41776b683772210dd765a55eeaad38b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1734405_collec_1_customers.x_1734405_collec_1.admin</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent display_value="">0c1776b683772210dd765a55eeaad378</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_c41776b683772210dd765a55eeaad38b</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_c41776b683772210dd765a55eeaad38b">481776b683772210dd765a55eeaad390</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-15 15:47:11</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

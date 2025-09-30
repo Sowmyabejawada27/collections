@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-15 15:55:50</sys_created_on>
+        <sys_id>b8dd8730834c3210dd765a55eeaad385</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1734405_collec_1_toll_payment.x_1734405_collec_1.admin</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_security_acl display_value="x_1734405_collec_1_toll_payment">2cdd4730834c3210dd765a55eeaad392</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_b8dd8730834c3210dd765a55eeaad385</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-15 15:55:50</sys_updated_on>
+        <sys_user_role display_value="x_1734405_collec_1.admin" name="x_1734405_collec_1.admin">e97e37b483f7ae10dd765a55eeaad31b</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_security_acl_role_b8dd8730834c3210dd765a55eeaad385</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-15 15:55:50</sys_created_on><sys_id>b8dd8730834c3210dd765a55eeaad385</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1734405_collec_1_toll_payment.x_1734405_collec_1.admin</sys_name><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_security_acl display_value="x_1734405_collec_1_toll_payment">2cdd4730834c3210dd765a55eeaad392</sys_security_acl><sys_update_name>sys_security_acl_role_b8dd8730834c3210dd765a55eeaad385</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-15 15:55:50</sys_updated_on><sys_user_role display_value="x_1734405_collec_1.admin" name="x_1734405_collec_1.admin">e97e37b483f7ae10dd765a55eeaad31b</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>731263606</payload_hash>
+        <record_name>x_1734405_collec_1_toll_payment.x_1734405_collec_1.admin</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-15 15:55:50</sys_created_on>
+        <sys_id>7cdd8730834c3210dd765a55eeaad38a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1994e16f1f30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-15 15:55:50</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>70dd8730014c321053214cd7a0b4058a</update_guid>
+        <update_guid_history>70dd8730014c321053214cd7a0b4058a:731263606</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1734405_collec_1_toll_payment.x_1734405_collec_1.admin">2e68842383c4b210dd765a55eeaad3e9</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-23 14:36:38</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>78bb1f46d88f4fd1990a7c5fd007b7f1</sys_id>
+        <sys_metadata>b8dd8730834c3210dd765a55eeaad385</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1734405_collec_1_toll_payment.x_1734405_collec_1.admin</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent display_value="">2cdd4730834c3210dd765a55eeaad392</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_b8dd8730834c3210dd765a55eeaad385</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_b8dd8730834c3210dd765a55eeaad385">7cdd8730834c3210dd765a55eeaad38a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-23 14:36:38</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

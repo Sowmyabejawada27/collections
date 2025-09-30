@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7eaac8e383c4b210dd765a55eeaad3fc" label="Activity" max_length="40" name="x_1734405_collec_1_activity" type="collection">
+        <element label="Vehicle Number" max_length="40" name="vehicle_number" type="string"/>
+        <element label="Field Reference" max_length="32" name="field_reference" reference="x_1734405_collec_1_toll_collection_case" type="reference"/>
+        <element choice="3" label="Activity Type" max_length="40" name="activity_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="SMS" sequence="2" value="sms"/>
+                <element inactive_on_update="false" label="Call" sequence="3" value="call"/>
+                <element inactive_on_update="false" label="Email" sequence="0" value="email"/>
+                <element inactive_on_update="false" label="Mail" sequence="1" value="mail"/>
+            </choice>
+        </element>
+        <element label="Activity Date" max_length="40" name="activity_date" type="glide_date_time"/>
+        <element label="Notes" max_length="100" name="notes" type="string"/>
+        <element label="Transaction ID" max_length="40" name="transaction_id" type="string"/>
+        <index name="index">
+            <element name="field_reference"/>
+        </index>
+    </element>
+</database>

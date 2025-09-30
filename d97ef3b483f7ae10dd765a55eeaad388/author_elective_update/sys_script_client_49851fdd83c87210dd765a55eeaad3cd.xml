@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>vehicle_owner</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Auto populate veh num and toll amount</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // Get values from the referenced Vehicle Owner record
+    var gr = new GlideRecord('vehical_owner'); // your Vehicle Owner table
+    if (gr.get(newValue)) {   // newValue is the sys_id of the selected owner
+        g_form.setValue('vehicle_number', gr.getValue('vehicle_number'));
+        g_form.setValue('total_outstanding_toll_balance', gr.getValue('total_outstanding_toll_balance'));
+    }
+}
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-17 05:50:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>49851fdd83c87210dd765a55eeaad3cd</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Auto populate veh num and toll amount</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_script_client_49851fdd83c87210dd765a55eeaad3cd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-17 06:30:47</sys_updated_on>
+        <table>x_1734405_collec_1_toll_transaction_case</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_script_client_49851fdd83c87210dd765a55eeaad3cd</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;vehicle_owner&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Auto populate veh num and toll amount&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // Get values from the referenced Vehicle Owner record
+    var gr = new GlideRecord('vehical_owner'); // your Vehicle Owner table
+    if (gr.get(newValue)) {   // newValue is the sys_id of the selected owner
+        g_form.setValue('vehicle_number', gr.getValue('vehicle_number'));
+        g_form.setValue('total_outstanding_toll_balance', gr.getValue('total_outstanding_toll_balance'));
+    }
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-17 05:50:01&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;49851fdd83c87210dd765a55eeaad3cd&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Auto populate veh num and toll amount&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Collections  " source="x_1734405_collec_1"&gt;d97ef3b483f7ae10dd765a55eeaad388&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Collections  "&gt;d97ef3b483f7ae10dd765a55eeaad388&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_49851fdd83c87210dd765a55eeaad3cd&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-17 06:30:47&lt;/sys_updated_on&gt;&lt;table&gt;x_1734405_collec_1_toll_transaction_case&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1271351863</payload_hash>
+        <record_name>Auto populate veh num and toll amount</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-17 06:30:47</sys_created_on>
+        <sys_id>c3af939d830c7210dd765a55eeaad3d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199565e57f50000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-17 06:30:47</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>8baf939d550c72109cd245de7cfae2d3</update_guid>
+        <update_guid_history>8baf939d550c72109cd245de7cfae2d3:1271351863,da0e97d94a0c7210d18c0bdacc914de9:1597822407,827b1319e80c72100539db865d1e93d5:-173370211,ab4897110c0c72102541ec14a0b62caa:-2076412733,f956df11520c721074ed6767d42dc00d:-2011945965</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-17 06:41:59</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>5acffc4673614f689f9e197d3b62a640</sys_id>
+        <sys_metadata>49851fdd83c87210dd765a55eeaad3cd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Auto populate veh num and toll amount</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent display_value="">d7e90bb8830c3210dd765a55eeaad3d5</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_script_client_49851fdd83c87210dd765a55eeaad3cd</sys_update_name>
+        <sys_update_version display_value="sys_script_client_49851fdd83c87210dd765a55eeaad3cd">c3af939d830c7210dd765a55eeaad3d4</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-17 06:41:59</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

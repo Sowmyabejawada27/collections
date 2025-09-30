@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="System Import Sets" source="com.glide.system_import_set">309f82e0c811221055906c7518aa2d82</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-19 11:56:10</sys_created_on>
+        <sys_id>c55dfa8283887610dd765a55eeaad3fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-19 11:56:10</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

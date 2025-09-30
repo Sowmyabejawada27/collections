@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource">
+    <ais_datasource action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conflict>false</conflict>
+        <filter/>
+        <force_late_binding>false</force_late_binding>
+        <name>Vehicle Owners Table</name>
+        <retention_policy/>
+        <source>x_1734405_collec_1_vehicle_owners</source>
+        <sys_class_name>ais_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:03:38</sys_created_on>
+        <sys_id>b57b089583c83210dd765a55eeaad385</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Vehicle Owners Table</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>ais_datasource_b57b089583c83210dd765a55eeaad385</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:17:14</sys_updated_on>
+        <type>internal</type>
+    </ais_datasource>
+</record_update>

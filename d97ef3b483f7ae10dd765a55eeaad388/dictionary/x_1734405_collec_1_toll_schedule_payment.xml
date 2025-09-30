@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9558920e83847610dd765a55eeaad339" label="Toll Schedule Payment " max_length="40" name="x_1734405_collec_1_toll_schedule_payment" type="collection">
+        <element label="Installment Date 6" max_length="40" name="installment_date_6" type="glide_date"/>
+        <element label="Installment Paid 2" max_length="40" name="installment_paid_2" type="boolean"/>
+        <element label="Installment Paid 6" max_length="40" name="installment_paid_6" type="boolean"/>
+        <element label="Installment Paid 4" max_length="40" name="installment_paid_4" type="boolean"/>
+        <element label="Installment Paid 7" max_length="40" name="installment_paid_7" type="boolean"/>
+        <element label="Installment Paid 9" max_length="40" name="installment_paid_9" type="boolean"/>
+        <element label="Installment Date 1" max_length="40" name="installment_date_1" type="glide_date"/>
+        <element label="Installment Date 5" max_length="40" name="installment_date_5" type="glide_date"/>
+        <element label="Installment Date 10" max_length="40" name="installment_date_10" type="glide_date"/>
+        <element label="Installment Paid 5" max_length="40" name="installment_paid_5" type="boolean"/>
+        <element label="Installment Date 8" max_length="40" name="installment_date_8" type="glide_date"/>
+        <element label="Installment Paid 1" max_length="255" name="installment_paid_1" type="boolean"/>
+        <element label="Installment Date 12" max_length="40" name="installment_date_12" type="glide_date"/>
+        <element label="Installment Paid 11" max_length="40" name="installment_paid_11" type="boolean"/>
+        <element label="Installment Date 11" max_length="40" name="installment_date_11" type="glide_date"/>
+        <element label="Installment Paid 12" max_length="40" name="installment_paid_12" type="boolean"/>
+        <element label="Installment Date 3" max_length="40" name="installment_date_3" type="glide_date"/>
+        <element label="Installment Date 4" max_length="255" name="installment_date_4" type="glide_date"/>
+        <element label="Installment Paid 8" max_length="40" name="installment_paid_8" type="boolean"/>
+        <element label="Installment Paid 3" max_length="40" name="installment_paid_3" type="boolean"/>
+        <element label="Installment Date 9" max_length="40" name="installment_date_9" type="glide_date"/>
+        <element label="Installment Date 7" max_length="40" name="installment_date_7" type="glide_date"/>
+        <element label="End Date" max_length="40" name="end_date" type="glide_date_time"/>
+        <element label="Start Date" max_length="255" name="start_date" type="glide_date_time"/>
+        <element choice="3" label="Payment Status" max_length="40" name="payment_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Inactive" sequence="1" value="inactive"/>
+            </choice>
+        </element>
+        <element label="Installment Amount" max_length="40" name="installment_amount" type="currency"/>
+        <element label="Installment Date 2" max_length="40" name="installment_date_2" type="glide_date"/>
+        <element label="Installment Paid 10" max_length="40" name="installment_paid_10" type="boolean"/>
+        <element label="Outstanding Balance" max_length="40" name="outstanding_balance" type="string"/>
+        <element label="Next Due Date" max_length="40" name="next_due_date" type="glide_date_time"/>
+        <element choice="3" label="Installment Frequency" max_length="40" name="installment_frequency" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Quarterly" sequence="1" value="quarterly"/>
+                <element inactive_on_update="false" label="Monthly" sequence="0" value="monthly"/>
+                <element inactive_on_update="false" label="Half-Yearly" sequence="2" value="half_yearly"/>
+            </choice>
+        </element>
+        <element label="Total Amount" max_length="40" name="total_amount" type="string"/>
+        <element label="Number Of Installments" max_length="40" name="number_of_installments" type="string"/>
+        <element label="Field Reference" max_length="32" name="field_reference" reference="x_1734405_collec_1_toll_collection_case" type="reference"/>
+        <element label="Amount Due" max_length="40" name="amount_due" type="string"/>
+        <index name="index">
+            <element name="field_reference"/>
+        </index>
+    </element>
+</database>

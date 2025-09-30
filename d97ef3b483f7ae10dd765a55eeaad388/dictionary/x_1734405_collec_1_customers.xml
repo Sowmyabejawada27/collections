@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="815dfa8283887610dd765a55eeaad3d0" extends="sys_import_set_row" label="customers" max_length="40" name="x_1734405_collec_1_customers" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Email" label="Email" max_length="40" name="u_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Vehicle Number" label="Vehicle Number" max_length="40" name="u_vehicle_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Owner Name" label="Owner Name" max_length="40" name="u_owner_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Vehicle Type" label="Vehicle Type" max_length="40" name="u_vehicle_type" type="string"/>
+        <element attributes="import_attribute_name=Total Amount" label="Total Amount" max_length="15" name="u_total_amount" type="decimal"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phone Number" label="Phone Number" max_length="40" name="u_phone_number" type="string"/>
+    </element>
+</database>

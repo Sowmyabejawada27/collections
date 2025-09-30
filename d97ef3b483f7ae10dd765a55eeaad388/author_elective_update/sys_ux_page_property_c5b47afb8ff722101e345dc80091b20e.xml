@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>sys_ux_applicability sys_id for Workspace audience</description>
+        <name>wbApplicabilityConfigId</name>
+        <page display_value="Collections  ">45b47afb7bf72210cae8e5697cc1c81c</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 11:32:11</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>c5b47afb8ff722101e345dc80091b20e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>wbApplicabilityConfigId</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_ux_page_property_c5b47afb8ff722101e345dc80091b20e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 11:32:15</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1734405_collec_1.45b47afb7bf72210cae8e5697cc1c81c.root.global.wbApplicabilityConfigId</unique_name>
+        <value>4ab4bafb83f72210dd765a55eeaad329</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=c5b47afb8ff722101e345dc80091b20e"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_ux_page_property_c5b47afb8ff722101e345dc80091b20e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>sys_ux_applicability sys_id for Workspace audience</description><name>wbApplicabilityConfigId</name><page display_value="Collections  ">45b47afb7bf72210cae8e5697cc1c81c</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-12 11:32:11</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>c5b47afb8ff722101e345dc80091b20e</sys_id><sys_mod_count>1</sys_mod_count><sys_name>wbApplicabilityConfigId</sys_name><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_update_name>sys_ux_page_property_c5b47afb8ff722101e345dc80091b20e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-12 11:32:15</sys_updated_on><type>string</type><unique_name>x_1734405_collec_1.45b47afb7bf72210cae8e5697cc1c81c.root.global.wbApplicabilityConfigId</unique_name><value>4ab4bafb83f72210dd765a55eeaad329</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=c5b47afb8ff722101e345dc80091b20e"/></record_update>]]></payload>
+        <payload_hash>531745152</payload_hash>
+        <record_name>wbApplicabilityConfigId</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 11:32:15</sys_created_on>
+        <sys_id>02b4bafb83f72210dd765a55eeaad330</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1993db28ade0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 11:32:15</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>c6b4bafb0df722106645f55d5f5b9d2f</update_guid>
+        <update_guid_history>c6b4bafb0df722106645f55d5f5b9d2f:531745152,0eb4bafbadf72210872301d4c9c2ca2d:983195475</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:04:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>7c5dbc30aef1494e98d7277d7cb35844</sys_id>
+        <sys_metadata>c5b47afb8ff722101e345dc80091b20e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>wbApplicabilityConfigId</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_c5b47afb8ff722101e345dc80091b20e</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_c5b47afb8ff722101e345dc80091b20e">02b4bafb83f72210dd765a55eeaad330</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:04:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

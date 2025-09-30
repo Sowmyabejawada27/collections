@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>installment_frequency</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Hide Installment Fields Based on Frequen</name>
+        <order/>
+        <script><![CDATA[function onLoad() {
+  var frequency = g_form.getValue('installment_frequency').toLowerCase();
+  var periods = 0;
+
+  switch (frequency) {
+    case 'monthly':
+      periods = 12;
+      break;
+    case 'quarterly':
+      periods = 4;
+      break;
+    case 'half_yearly':
+      periods = 2;
+      break;
+    default:
+      periods = 0;
+  }
+
+  for (var i = 1; i <= 12; i++) {
+    var dateField = 'installment_date_' + i;
+    var paidField = 'installment_paid_' + i;
+
+    var showField = i <= periods;
+    g_form.setDisplay(dateField, showField);
+    g_form.setDisplay(paidField, showField);
+  }
+}
+
+
+
+
+
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-29 11:47:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>47ea9e9583183210dd765a55eeaad336</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>Hide Installment Fields Based on Frequen</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_script_client_47ea9e9583183210dd765a55eeaad336</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-29 12:57:33</sys_updated_on>
+        <table>x_1734405_collec_1_toll_schedule_payment</table>
+        <type>onLoad</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

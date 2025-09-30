@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_attribute">
+    <ais_datasource_attribute action="DELETE">
+        <attribute display_value="index_attachments">2dd8f14753320010ffaaddeeff7b1293</attribute>
+        <datasource display_value="Schedule Payment Plan Table">beb4fafb83f72210dd765a55eeaad351</datasource>
+        <source>x_1734405_collec_1_schedule_payment_plan</source>
+        <sys_class_name>ais_datasource_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 11:32:17</sys_created_on>
+        <sys_id>beb4fafb83f72210dd765a55eeaad352</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>ais_datasource_attribute_beb4fafb83f72210dd765a55eeaad352</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 11:32:17</sys_updated_on>
+        <value>false</value>
+    </ais_datasource_attribute>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>ais_datasource_attribute_beb4fafb83f72210dd765a55eeaad352</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_attribute"><ais_datasource_attribute action="INSERT_OR_UPDATE"><attribute display_value="index_attachments">2dd8f14753320010ffaaddeeff7b1293</attribute><datasource display_value="Schedule Payment Plan Table">beb4fafb83f72210dd765a55eeaad351</datasource><source>x_1734405_collec_1_schedule_payment_plan</source><sys_class_name>ais_datasource_attribute</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-12 11:32:17</sys_created_on><sys_id>beb4fafb83f72210dd765a55eeaad352</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_update_name>ais_datasource_attribute_beb4fafb83f72210dd765a55eeaad352</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-12 11:32:17</sys_updated_on><value>false</value></ais_datasource_attribute></record_update>]]></payload>
+        <payload_hash>-1446861748</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 11:32:17</sys_created_on>
+        <sys_id>72b4fafb83f72210dd765a55eeaad359</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1993db2952e0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 11:32:17</sys_updated_on>
+        <type>AI Search Indexed Source Attribute</type>
+        <update_guid>76b4fafba3f7221079f57a9a23a0a458</update_guid>
+        <update_guid_history>76b4fafba3f7221079f57a9a23a0a458:-1446861748</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">22cc928d83403210dd765a55eeaad3c4</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 07:00:05</sys_created_on>
+        <sys_db_object display_value="" name="ais_datasource_attribute">ais_datasource_attribute</sys_db_object>
+        <sys_id>046c9df99ee5434cba30021beb916f10</sys_id>
+        <sys_metadata>beb4fafb83f72210dd765a55eeaad352</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>ais_datasource_attribute_beb4fafb83f72210dd765a55eeaad352</sys_update_name>
+        <sys_update_version display_value="ais_datasource_attribute_beb4fafb83f72210dd765a55eeaad352">72b4fafb83f72210dd765a55eeaad359</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 07:00:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
