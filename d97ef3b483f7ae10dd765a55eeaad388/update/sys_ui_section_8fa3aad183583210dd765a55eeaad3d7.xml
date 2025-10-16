@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="8fa3aad183583210dd765a55eeaad3d7" sys_domain="global" table="sys_dictionary" version="3" view="lookup">
+        <sys_ui_annotation action="INSERT_OR_UPDATE">
+            <is_plain_text>false</is_plain_text>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-29 12:24:20</sys_created_on>
+            <sys_id>0ba3ae5183583210dd765a55eeaad32a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-29 12:24:20</sys_updated_on>
+            <text>Dictionary Form Reference Section Description</text>
+            <type display_value="Section Details">19756e5ec3313000bac1addbdfba8f18</type>
+        </sys_ui_annotation>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>0ba3ae5183583210dd765a55eeaad32a</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-29 12:24:20</sys_created_on>
+            <sys_id>43a3aad183583210dd765a55eeaad3d9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sys_dictionary" sys_domain="global" view="87a3ae5183583210dd765a55eeaad326">8fa3aad183583210dd765a55eeaad3d7</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-29 12:24:20</sys_updated_on>
+            <sys_user/>
+            <type>annotation</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reference</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-29 12:24:20</sys_created_on>
+            <sys_id>43a3aad183583210dd765a55eeaad3da</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sys_dictionary" sys_domain="global" view="87a3ae5183583210dd765a55eeaad326">8fa3aad183583210dd765a55eeaad3d7</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-29 12:24:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reference_qual_condition</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-29 12:24:20</sys_created_on>
+            <sys_id>4ba3aad183583210dd765a55eeaad3da</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="sys_dictionary" sys_domain="global" view="87a3ae5183583210dd765a55eeaad326">8fa3aad183583210dd765a55eeaad3d7</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-29 12:24:20</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>sys_dictionary</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-29 12:24:20</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8fa3aad183583210dd765a55eeaad3d7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>sys_dictionary</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+            <sys_update_name>sys_ui_section_8fa3aad183583210dd765a55eeaad3d7</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-29 12:24:20</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Lookup" name="lookup">87a3ae5183583210dd765a55eeaad326</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

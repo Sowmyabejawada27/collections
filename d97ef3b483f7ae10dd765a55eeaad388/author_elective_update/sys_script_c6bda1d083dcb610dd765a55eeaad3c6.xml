@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="DELETE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1734405_collec_1_toll_collection_case</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_1734405_collec_1_toll_collection_case">vehicle_numberISNOTEMPTY^EQ<item endquery="false" field="vehicle_number" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Total due amount population</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+gs.info("runned")
+
+  if (!current.vehicle_number) {
+    current.total_amount = '';
+    return;
+  }
+
+  var vehicleGR = new GlideRecord('x_1734405_collec_1_toll_collection_case'); // Replace with your actual vehicle table name
+  if (vehicleGR.get(current.vehicle_number)) {
+    current.total_amount = vehicleGR.getValue('total_amount_due'); // Use getValue for safety
+  }
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-26 05:59:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c6bda1d083dcb610dd765a55eeaad3c6</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Total due amount population</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_script_c6bda1d083dcb610dd765a55eeaad3c6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-26 06:16:59</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="DELETE" query="documentkey=c6bda1d083dcb610dd765a55eeaad3c6"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_script_c6bda1d083dcb610dd765a55eeaad3c6</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;x_1734405_collec_1_toll_collection_case&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition table="x_1734405_collec_1_toll_collection_case"&gt;vehicle_numberISNOTEMPTY^EQ&lt;item endquery="false" field="vehicle_number" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/filter_condition&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Total due amount population&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous) {
+gs.info("runned")
+
+  if (!current.vehicle_number) {
+    current.total_amount = '';
+    return;
+  }
+
+  var vehicleGR = new GlideRecord('x_1734405_collec_1_toll_collection_case'); // Replace with your actual vehicle table name
+  if (vehicleGR.get(current.vehicle_number)) {
+    current.total_amount = vehicleGR.getValue('total_amount_due'); // Use getValue for safety
+  }
+
+})(current, previous);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-26 05:59:41&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;c6bda1d083dcb610dd765a55eeaad3c6&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;Total due amount population&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Collections  " source="x_1734405_collec_1"&gt;d97ef3b483f7ae10dd765a55eeaad388&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Collections  "&gt;d97ef3b483f7ae10dd765a55eeaad388&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_c6bda1d083dcb610dd765a55eeaad3c6&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-26 06:16:59&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=c6bda1d083dcb610dd765a55eeaad3c6"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-105486961</payload_hash>
+        <record_name>Total due amount population</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-26 06:16:59</sys_created_on>
+        <sys_id>68d2719883dcb610dd765a55eeaad382</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19984aaf1bc0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-26 06:16:59</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>6cd271983bdcb6102d8c35d071f07b81</update_guid>
+        <update_guid_history>6cd271983bdcb6102d8c35d071f07b81:-105486961,cfb2fd5804dcb610b6518fdfdfe45761:-844143368,05af255455dcb610e00b6c3fbea64983:-1334439212,17dee91469dcb6103204da42843fbf3a:1933662255</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-26 06:24:01</sys_created_on>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>126816e34edf490c95b5d2075a746684</sys_id>
+        <sys_metadata>c6bda1d083dcb610dd765a55eeaad3c6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Total due amount population</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent display_value="Toll Collection Case">0a85b00483547610dd765a55eeaad33c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_script_c6bda1d083dcb610dd765a55eeaad3c6</sys_update_name>
+        <sys_update_version display_value="sys_script_c6bda1d083dcb610dd765a55eeaad3c6">68d2719883dcb610dd765a55eeaad382</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-26 06:24:01</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

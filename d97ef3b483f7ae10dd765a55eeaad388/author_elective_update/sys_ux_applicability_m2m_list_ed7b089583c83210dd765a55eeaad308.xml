@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="DELETE">
+        <active>true</active>
+        <applicability display_value="Audience for app toll-collections">517bc49583c83210dd765a55eeaad3df</applicability>
+        <list/>
+        <order>100</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:03:37</sys_created_on>
+        <sys_id>ed7b089583c83210dd765a55eeaad308</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_ed7b089583c83210dd765a55eeaad308</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:03:37</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_ux_applicability_m2m_list_ed7b089583c83210dd765a55eeaad308</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list"><sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE"><active>true</active><applicability display_value="Audience for app toll-collections">517bc49583c83210dd765a55eeaad3df</applicability><list/><order>100</order><sys_class_name>sys_ux_applicability_m2m_list</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-16 15:03:37</sys_created_on><sys_id>ed7b089583c83210dd765a55eeaad308</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_update_name>sys_ux_applicability_m2m_list_ed7b089583c83210dd765a55eeaad308</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-16 15:03:37</sys_updated_on></sys_ux_applicability_m2m_list></record_update>]]></payload>
+        <payload_hash>-2109564591</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:12:47</sys_created_on>
+        <sys_id>449d049983c83210dd765a55eeaad334</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1995315e55b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:12:47</sys_updated_on>
+        <type>List Applicability</type>
+        <update_guid>217b0895aec83210edcba49e08ae7b0a</update_guid>
+        <update_guid_history>217b0895aec83210edcba49e08ae7b0a:947366532,217b0895aec83210edcba49e08ae7b0a:947366532</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:12:48</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_applicability_m2m_list">sys_ux_applicability_m2m_list</sys_db_object>
+        <sys_id>1de1b96424664b88959ce7f984391840</sys_id>
+        <sys_metadata>ed7b089583c83210dd765a55eeaad308</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_ux_applicability_m2m_list_ed7b089583c83210dd765a55eeaad308</sys_update_name>
+        <sys_update_version display_value="sys_ux_applicability_m2m_list_ed7b089583c83210dd765a55eeaad308">449d049983c83210dd765a55eeaad334</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:12:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

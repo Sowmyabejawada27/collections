@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Ribbon Config ID</description>
+        <name>ribbonConfigId</name>
+        <page display_value="">1c7b849545c832102e38a5a4683ffeb5</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:03:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>9c7b8495bcc832109c2c008cd77f8da6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonConfigId</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_ux_page_property_9c7b8495bcc832109c2c008cd77f8da6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:03:34</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1734405_collec_1.1c7b849545c832102e38a5a4683ffeb5.root.ribbonConfigId</unique_name>
+        <value>147b8495d7c8321047f473a0f12f3fa7</value>
+    </sys_ux_page_property>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_ux_page_property_9c7b8495bcc832109c2c008cd77f8da6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Ribbon Config ID</description><name>ribbonConfigId</name><page display_value="">1c7b849545c832102e38a5a4683ffeb5</page><required_translations/><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-16 15:03:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>9c7b8495bcc832109c2c008cd77f8da6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ribbonConfigId</sys_name><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_update_name>sys_ux_page_property_9c7b8495bcc832109c2c008cd77f8da6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-16 15:03:34</sys_updated_on><type>string</type><unique_name>x_1734405_collec_1.1c7b849545c832102e38a5a4683ffeb5.root.ribbonConfigId</unique_name><value>147b8495d7c8321047f473a0f12f3fa7</value></sys_ux_page_property></record_update>]]></payload>
+        <payload_hash>501625775</payload_hash>
+        <record_name>ribbonConfigId</record_name>
+        <reverted_from/>
+        <source>6243e62283332210dd765a55eeaad3a1</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by/>
+        <sys_created_on>2025-09-08 13:03:40</sys_created_on>
+        <sys_id>d49d049983c83210dd765a55eeaad3be</sys_id>
+        <sys_mod_count/>
+        <sys_recorded_at>199296ccbe00000000</sys_recorded_at>
+        <sys_updated_by/>
+        <sys_updated_on/>
+        <type>UX Page Property</type>
+        <update_guid>949d049921c832101bd78c160f5837be</update_guid>
+        <update_guid_history>949d049921c832101bd78c160f5837be:501625775</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:12:49</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>a9d5adcb8842458080b9ec25782b7640</sys_id>
+        <sys_metadata>9c7b8495bcc832109c2c008cd77f8da6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonConfigId</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_9c7b8495bcc832109c2c008cd77f8da6</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_9c7b8495bcc832109c2c008cd77f8da6">d49d049983c83210dd765a55eeaad3be</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:12:49</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

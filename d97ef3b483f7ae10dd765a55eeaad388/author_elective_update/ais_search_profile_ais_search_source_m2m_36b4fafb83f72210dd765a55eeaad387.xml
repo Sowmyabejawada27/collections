@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="DELETE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="collections Search Profile">81b47afb78f722102bf7569392ac431c</profile>
+        <search_source display_value="Schedule Payment Plan">f2b4fafb83f72210dd765a55eeaad384</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 11:32:17</sys_created_on>
+        <sys_id>36b4fafb83f72210dd765a55eeaad387</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>collections Search Profile.Schedule Payment Plan</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_36b4fafb83f72210dd765a55eeaad387</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 11:32:17</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>ais_search_profile_ais_search_source_m2m_36b4fafb83f72210dd765a55eeaad387</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m"><ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE"><exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results><exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results><exclude_in_regular_search>false</exclude_in_regular_search><profile display_value="collections Search Profile">81b47afb78f722102bf7569392ac431c</profile><search_source display_value="Schedule Payment Plan">f2b4fafb83f72210dd765a55eeaad384</search_source><sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-12 11:32:17</sys_created_on><sys_id>36b4fafb83f72210dd765a55eeaad387</sys_id><sys_mod_count>0</sys_mod_count><sys_name>collections Search Profile.Schedule Payment Plan</sys_name><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_update_name>ais_search_profile_ais_search_source_m2m_36b4fafb83f72210dd765a55eeaad387</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-12 11:32:17</sys_updated_on></ais_search_profile_ais_search_source_m2m></record_update>]]></payload>
+        <payload_hash>-92445717</payload_hash>
+        <record_name>collections Search Profile.Schedule Payment Plan</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 11:32:18</sys_created_on>
+        <sys_id>f2b4fafb83f72210dd765a55eeaad390</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1993db296540000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 11:32:18</sys_updated_on>
+        <type>AI Search Search Profile Search Source M</type>
+        <update_guid>f6b4fafb5cf722101f59a7df05eca58f</update_guid>
+        <update_guid_history>f6b4fafb5cf722101f59a7df05eca58f:-92445717</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="collections Search Profile.Schedule Payment Plan">9acc928d83403210dd765a55eeaad354</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 07:00:04</sys_created_on>
+        <sys_db_object display_value="" name="ais_search_profile_ais_search_source_m2m">ais_search_profile_ais_search_source_m2m</sys_db_object>
+        <sys_id>82287fbc9d3c4c3c9993d444bcc21010</sys_id>
+        <sys_metadata>36b4fafb83f72210dd765a55eeaad387</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>collections Search Profile.Schedule Payment Plan</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_36b4fafb83f72210dd765a55eeaad387</sys_update_name>
+        <sys_update_version display_value="ais_search_profile_ais_search_source_m2m_36b4fafb83f72210dd765a55eeaad387">f2b4fafb83f72210dd765a55eeaad390</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 07:00:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

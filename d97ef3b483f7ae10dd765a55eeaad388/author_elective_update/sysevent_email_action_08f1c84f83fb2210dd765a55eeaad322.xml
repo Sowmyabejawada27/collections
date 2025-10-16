@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_email_action">
+    <sysevent_email_action action="DELETE">
+        <action_insert>true</action_insert>
+        <action_update>true</action_update>
+        <active>true</active>
+        <advanced_condition/>
+        <affected_field_on_event/>
+        <category display_value="Uncategorized" name="Uncategorized">c97d83137f4432005f58108c3ffa917a</category>
+        <collection>x_1734405_collec_1_schedule_payment_plan</collection>
+        <condition/>
+        <content_type>text/html</content_type>
+        <default_interval/>
+        <description/>
+        <digest_from/>
+        <digest_html/>
+        <digest_reply_to/>
+        <digest_separator_html><![CDATA[<p>&nbsp;</p>
+<hr>
+<p>&nbsp;</p>]]></digest_separator_html>
+        <digest_separator_text><![CDATA[\n--------------------------------------------------------------------------------\n]]></digest_separator_text>
+        <digest_subject/>
+        <digest_template/>
+        <digest_text/>
+        <digestable>false</digestable>
+        <enable_dynamic_translation>false</enable_dynamic_translation>
+        <event_name>activate.life.cycle.migration</event_name>
+        <event_parm_1>false</event_parm_1>
+        <event_parm_2>false</event_parm_2>
+        <exclude_delegates>false</exclude_delegates>
+        <force_delivery>false</force_delivery>
+        <from/>
+        <generation_type>engine</generation_type>
+        <importance/>
+        <include_attachments>false</include_attachments>
+        <item>event.parm1</item>
+        <item_table/>
+        <mandatory>false</mandatory>
+        <message/>
+        <message_html><![CDATA[<p>Hello ${customer_email.customer_name},</p>
+<p>Your schedule payment plan has been created successfully.</p>
+<p>]]>📌<![CDATA[ Plan Details:<br>- Account Number: ${customer_email.field_customer.account_number}<br>- Payment Plan: ${payment_plan}<br>- Payment Amount: ${overdue_amount}<br>- Frequency: ${frequency}<br>- Late Fee (if applicable): ${late_fee}<br>- Total Amount Past Due: ${customer_email.field_customer.field_customer.current_balance}</p>
+<p>]]>👉<![CDATA[ You can view your schedule payment plan by clicking the link below:<br>${URI_REF}</p>
+<p>Please make sure payments are made on time to avoid additional charges.</p>
+<p>Thank you, &nbsp;<br>Collections Team</p>]]></message_html>
+        <message_list/>
+        <message_text/>
+        <name>CSR Creates Schedule Payment Plan</name>
+        <omit_watermark>false</omit_watermark>
+        <order>100</order>
+        <push_message_only>false</push_message_only>
+        <recipient_fields>customer_email.email</recipient_fields>
+        <recipient_groups/>
+        <recipient_users>6f5f1caf83692210dd765a55eeaad33f</recipient_users>
+        <reply_to/>
+        <send_self>true</send_self>
+        <sms_alternate/>
+        <style/>
+        <subject>Your Schedule Payment Plan Has Been Created</subject>
+        <subscribable>false</subscribable>
+        <sys_class_name>sysevent_email_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 14:56:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>08f1c84f83fb2210dd765a55eeaad322</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>CSR Creates Schedule Payment Plan</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sysevent_email_action_08f1c84f83fb2210dd765a55eeaad322</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-10 07:03:26</sys_updated_on>
+        <sys_version>2</sys_version>
+        <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
+        <type>email</type>
+        <weight>0</weight>
+    </sysevent_email_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sysevent_email_action_08f1c84f83fb2210dd765a55eeaad322</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;x_1734405_collec_1_schedule_payment_plan&lt;/collection&gt;&lt;condition/&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;activate.life.cycle.migration&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;engine&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;Hello ${customer_email.customer_name},&lt;/p&gt;
+&lt;p&gt;Your schedule payment plan has been created successfully.&lt;/p&gt;
+&lt;p&gt;]]&gt;📌&lt;![CDATA[ Plan Details:&lt;br&gt;- Account Number: ${customer_email.field_customer.account_number}&lt;br&gt;- Payment Plan: ${payment_plan}&lt;br&gt;- Payment Amount: ${overdue_amount}&lt;br&gt;- Frequency: ${frequency}&lt;br&gt;- Late Fee (if applicable): ${late_fee}&lt;br&gt;- Total Amount Past Due: ${customer_email.field_customer.field_customer.current_balance}&lt;/p&gt;
+&lt;p&gt;]]&gt;👉&lt;![CDATA[ You can view your schedule payment plan by clicking the link below:&lt;br&gt;${URI_REF}&lt;/p&gt;
+&lt;p&gt;Please make sure payments are made on time to avoid additional charges.&lt;/p&gt;
+&lt;p&gt;Thank you, &amp;nbsp;&lt;br&gt;Collections Team&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;CSR Creates Schedule Payment Plan&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields&gt;customer_email.email&lt;/recipient_fields&gt;&lt;recipient_groups/&gt;&lt;recipient_users&gt;6f5f1caf83692210dd765a55eeaad33f&lt;/recipient_users&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Your Schedule Payment Plan Has Been Created&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-09 14:56:13&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;08f1c84f83fb2210dd765a55eeaad322&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;CSR Creates Schedule Payment Plan&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Collections  " source="x_1734405_collec_1"&gt;d97ef3b483f7ae10dd765a55eeaad388&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Collections  "&gt;d97ef3b483f7ae10dd765a55eeaad388&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_08f1c84f83fb2210dd765a55eeaad322&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-10 07:03:26&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>172720094</payload_hash>
+        <record_name>CSR Creates Schedule Payment Plan</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-10 07:03:26</sys_created_on>
+        <sys_id>8d04ab4783b32210dd765a55eeaad396</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199326fb8150000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-10 07:03:26</sys_updated_on>
+        <type>Notification</type>
+        <update_guid>890427cfbe7322109c9b07df953031b4</update_guid>
+        <update_guid_history>890427cfbe7322109c9b07df953031b4:172720094,27d5684f88bf22108076f3cdbd4028e5:23255006,a462a847bcbf2210f402d398a5fced73:187373860,e8e068876bbf221098e79391f5e9b515:-750467033,324804477c3f221001cbd21122730f22:-2014504630,5ed74447bd3f221088d87ad70319d6f3:-1180209529,41a64cc38d3f2210b63eee4059142b4c:-1418935494</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-10 07:10:12</sys_created_on>
+        <sys_db_object display_value="" name="sysevent_email_action">sysevent_email_action</sys_db_object>
+        <sys_id>739c8510143b45828e7d7e3fd1fcd7a4</sys_id>
+        <sys_metadata>08f1c84f83fb2210dd765a55eeaad322</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CSR Creates Schedule Payment Plan</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent display_value="">22f7873283f72210dd765a55eeaad3f6</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sysevent_email_action_08f1c84f83fb2210dd765a55eeaad322</sys_update_name>
+        <sys_update_version display_value="sysevent_email_action_08f1c84f83fb2210dd765a55eeaad322">8d04ab4783b32210dd765a55eeaad396</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-10 07:10:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

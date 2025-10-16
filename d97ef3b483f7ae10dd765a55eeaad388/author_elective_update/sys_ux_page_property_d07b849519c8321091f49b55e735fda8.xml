@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Tabs Configuration</description>
+        <name>chrome_tab</name>
+        <page display_value="Toll Collections">1c7b849545c832102e38a5a4683ffeb5</page>
+        <required_translations>[ {
+  "message" : "New Toll Payment ",
+  "comment" : ""
+}, {
+  "message" : "New Toll Schedule Payment Plan",
+  "comment" : ""
+}, {
+  "message" : "New Vehicle Owners",
+  "comment" : ""
+} ]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:03:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>d07b849519c8321091f49b55e735fda8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>chrome_tab</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_ux_page_property_d07b849519c8321091f49b55e735fda8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:03:38</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1734405_collec_1.1c7b849545c832102e38a5a4683ffeb5.root.global.chrome_tab</unique_name>
+        <value>{"contextual":["record"],"newTabMenu":[{"label":{"translatable":true,"message":"New Vehicle Owners"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_vehicle_owners","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_vehicle_owners","canCreate":true}}},{"label":{"translatable":true,"message":"New Toll Payment "},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_toll_payment","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_toll_payment","canCreate":true}}},{"label":{"translatable":true,"message":"New Toll Schedule Payment Plan"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_toll_recharge_plan","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_toll_recharge_plan","canCreate":true}}}],"maxMainTabLimit":10,"maxTotalSubTabLimit":30}</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=d07b849519c8321091f49b55e735fda8"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_ux_page_property_d07b849519c8321091f49b55e735fda8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Tabs Configuration</description><name>chrome_tab</name><page display_value="Toll Collections">1c7b849545c832102e38a5a4683ffeb5</page><required_translations>[ {
+  "message" : "New Toll Payment ",
+  "comment" : ""
+}, {
+  "message" : "New Toll Schedule Payment Plan",
+  "comment" : ""
+}, {
+  "message" : "New Vehicle Owners",
+  "comment" : ""
+} ]</required_translations><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-16 15:03:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>d07b849519c8321091f49b55e735fda8</sys_id><sys_mod_count>1</sys_mod_count><sys_name>chrome_tab</sys_name><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_update_name>sys_ux_page_property_d07b849519c8321091f49b55e735fda8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-16 15:03:38</sys_updated_on><type>json</type><unique_name>x_1734405_collec_1.1c7b849545c832102e38a5a4683ffeb5.root.global.chrome_tab</unique_name><value>{"contextual":["record"],"newTabMenu":[{"label":{"translatable":true,"message":"New Vehicle Owners"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_vehicle_owners","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_vehicle_owners","canCreate":true}}},{"label":{"translatable":true,"message":"New Toll Payment "},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_toll_payment","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_toll_payment","canCreate":true}}},{"label":{"translatable":true,"message":"New Toll Schedule Payment Plan"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_toll_recharge_plan","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_toll_recharge_plan","canCreate":true}}}],"maxMainTabLimit":10,"maxTotalSubTabLimit":30}</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=d07b849519c8321091f49b55e735fda8"/></record_update>]]></payload>
+        <payload_hash>2019138682</payload_hash>
+        <record_name>chrome_tab</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:03:38</sys_created_on>
+        <sys_id>7d7b089583c83210dd765a55eeaad383</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>199530d82ee0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:03:38</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>357b0895efc83210b19132bf7f4f8183</update_guid>
+        <update_guid_history>357b0895efc83210b19132bf7f4f8183:2019138682,f97b089522c832101849fbd680e73a81:268101639</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:12:49</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>29a74a586f114e6cacc459cc3c461584</sys_id>
+        <sys_metadata>d07b849519c8321091f49b55e735fda8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_tab</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_d07b849519c8321091f49b55e735fda8</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_d07b849519c8321091f49b55e735fda8">7d7b089583c83210dd765a55eeaad383</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:12:49</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

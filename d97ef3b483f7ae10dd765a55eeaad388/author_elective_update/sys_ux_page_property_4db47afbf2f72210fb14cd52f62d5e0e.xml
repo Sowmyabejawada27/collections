@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="DELETE">
+        <choices/>
+        <description>Tabs Configuration</description>
+        <name>chrome_tab</name>
+        <page display_value="Collections  ">45b47afb7bf72210cae8e5697cc1c81c</page>
+        <required_translations>[ {
+  "message" : "New Collection Case",
+  "comment" : ""
+}, {
+  "message" : "New Customers",
+  "comment" : ""
+}, {
+  "message" : "New Schedule Payment Plan",
+  "comment" : ""
+} ]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 11:32:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>4db47afbf2f72210fb14cd52f62d5e0e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>chrome_tab</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_ux_page_property_4db47afbf2f72210fb14cd52f62d5e0e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 11:32:16</sys_updated_on>
+        <type>json</type>
+        <unique_name>x_1734405_collec_1.45b47afb7bf72210cae8e5697cc1c81c.root.global.chrome_tab</unique_name>
+        <value>{"contextual":["record"],"newTabMenu":[{"label":{"translatable":true,"message":"New Collection Case"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_collection_case","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_collection_case","canCreate":true}}},{"label":{"translatable":true,"message":"New Customers"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_customers","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_customers","canCreate":true}}},{"label":{"translatable":true,"message":"New Schedule Payment Plan"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_schedule_payment_plan","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_schedule_payment_plan","canCreate":true}}}],"maxMainTabLimit":10,"maxTotalSubTabLimit":30}</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="DELETE" query="documentkey=4db47afbf2f72210fb14cd52f62d5e0e"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_ux_page_property_4db47afbf2f72210fb14cd52f62d5e0e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property"><sys_ux_page_property action="INSERT_OR_UPDATE"><choices/><description>Tabs Configuration</description><name>chrome_tab</name><page display_value="Collections  ">45b47afb7bf72210cae8e5697cc1c81c</page><required_translations>[ {
+  "message" : "New Collection Case",
+  "comment" : ""
+}, {
+  "message" : "New Customers",
+  "comment" : ""
+}, {
+  "message" : "New Schedule Payment Plan",
+  "comment" : ""
+} ]</required_translations><route/><suffix/><sys_class_name>sys_ux_page_property</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-12 11:32:12</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>4db47afbf2f72210fb14cd52f62d5e0e</sys_id><sys_mod_count>1</sys_mod_count><sys_name>chrome_tab</sys_name><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_update_name>sys_ux_page_property_4db47afbf2f72210fb14cd52f62d5e0e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-12 11:32:16</sys_updated_on><type>json</type><unique_name>x_1734405_collec_1.45b47afb7bf72210cae8e5697cc1c81c.root.global.chrome_tab</unique_name><value>{"contextual":["record"],"newTabMenu":[{"label":{"translatable":true,"message":"New Collection Case"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_collection_case","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_collection_case","canCreate":true}}},{"label":{"translatable":true,"message":"New Customers"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_customers","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_customers","canCreate":true}}},{"label":{"translatable":true,"message":"New Schedule Payment Plan"},"routeInfo":{"route":"record","fields":{"table":"x_1734405_collec_1_schedule_payment_plan","sysId":"-1"},"multiInstField":"sysId"},"condition":{"tableDescription":{"table":"x_1734405_collec_1_schedule_payment_plan","canCreate":true}}}],"maxMainTabLimit":10,"maxTotalSubTabLimit":30}</value></sys_ux_page_property><sys_translated_text action="delete_multiple" query="documentkey=4db47afbf2f72210fb14cd52f62d5e0e"/></record_update>]]></payload>
+        <payload_hash>630688367</payload_hash>
+        <record_name>chrome_tab</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 11:32:16</sys_created_on>
+        <sys_id>2ab4bafb83f72210dd765a55eeaad3c3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1993db290070000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 11:32:16</sys_updated_on>
+        <type>UX Page Property</type>
+        <update_guid>eeb4bafb62f7221006a9dc657e40ffc2</update_guid>
+        <update_guid_history>eeb4bafb62f7221006a9dc657e40ffc2:630688367,a6b4bafb6af72210746441f1a0f02dc1:-1498844</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 15:04:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_page_property">sys_ux_page_property</sys_db_object>
+        <sys_id>098a48b49e06431e846c19516741fba4</sys_id>
+        <sys_metadata>4db47afbf2f72210fb14cd52f62d5e0e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>chrome_tab</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_ux_page_property_4db47afbf2f72210fb14cd52f62d5e0e</sys_update_name>
+        <sys_update_version display_value="sys_ux_page_property_4db47afbf2f72210fb14cd52f62d5e0e">2ab4bafb83f72210dd765a55eeaad3c3</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 15:04:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

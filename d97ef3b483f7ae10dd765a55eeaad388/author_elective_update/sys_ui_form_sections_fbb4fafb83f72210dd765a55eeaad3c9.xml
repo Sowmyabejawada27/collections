@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections action="DELETE" form_id="fbb4fafb83f72210dd765a55eeaad3c9" sys_domain="global" table="x_1734405_collec_1_customers" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-12 11:32:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>08c47efb83f72210dd765a55eeaad307</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1734405_collec_1_customers" name="x_1734405_collec_1_customers" sys_domain="global" view="41b47afbb8f72210eccbdc9fc4b64214">fbb4fafb83f72210dd765a55eeaad3c9</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customers" sys_domain="global" view="41b47afbb8f72210eccbdc9fc4b64214">80c47efb83f72210dd765a55eeaad306</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-12 11:32:22</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1734405_collec_1_customers</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-12 11:32:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fbb4fafb83f72210dd765a55eeaad3c9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1734405_collec_1_customers</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+            <sys_update_name>sys_ui_form_sections_fbb4fafb83f72210dd765a55eeaad3c9</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-12 11:32:21</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace Collections   0" name="workspace-collections---0">41b47afbb8f72210eccbdc9fc4b64214</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_ui_form_sections_fbb4fafb83f72210dd765a55eeaad3c9</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_form_sections form_id="fbb4fafb83f72210dd765a55eeaad3c9" sys_domain="global" table="x_1734405_collec_1_customers" version="3"><sys_ui_form_section action="INSERT_OR_UPDATE"><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-12 11:32:22</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>08c47efb83f72210dd765a55eeaad307</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="x_1734405_collec_1_customers" name="x_1734405_collec_1_customers" sys_domain="global" view="41b47afbb8f72210eccbdc9fc4b64214">fbb4fafb83f72210dd765a55eeaad3c9</sys_ui_form><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customers" sys_domain="global" view="41b47afbb8f72210eccbdc9fc4b64214">80c47efb83f72210dd765a55eeaad306</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-12 11:32:22</sys_updated_on></sys_ui_form_section><sys_ui_form action="INSERT_OR_UPDATE"><name>x_1734405_collec_1_customers</name><roles/><sys_class_name>sys_ui_form</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-12 11:32:21</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>fbb4fafb83f72210dd765a55eeaad3c9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1734405_collec_1_customers</sys_name><sys_overrides/><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_update_name>sys_ui_form_sections_fbb4fafb83f72210dd765a55eeaad3c9</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-12 11:32:21</sys_updated_on><sys_user/><view display_value="Workspace Collections   0" name="workspace-collections---0">41b47afbb8f72210eccbdc9fc4b64214</view><view_name/></sys_ui_form></sys_ui_form_sections></record_update>]]></payload>
+        <payload_hash>-968452907</payload_hash>
+        <record_name>Customers</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-12 11:32:22</sys_created_on>
+        <sys_id>c0c47efb83f72210dd765a55eeaad326</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1993db2a7d90000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-12 11:32:22</sys_updated_on>
+        <type>Form Sections</type>
+        <update_guid>88c47efb6af72210e831e76432be5925</update_guid>
+        <update_guid_history>88c47efb6af72210e831e76432be5925:-968452907,bbb47efbc5f7221079e544d3cff59f04:1526858233</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-15 15:47:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_form">sys_ui_form</sys_db_object>
+        <sys_id>1e7e9701b07e4942a38a8fce5250a251</sys_id>
+        <sys_metadata>fbb4fafb83f72210dd765a55eeaad3c9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1734405_collec_1_customers</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent display_value="">cb07f2b683772210dd765a55eeaad3b1</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_ui_form_sections_fbb4fafb83f72210dd765a55eeaad3c9</sys_update_name>
+        <sys_update_version display_value="sys_ui_form_sections_fbb4fafb83f72210dd765a55eeaad3c9">c0c47efb83f72210dd765a55eeaad326</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-15 15:47:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

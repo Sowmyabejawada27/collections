@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="068855d583903210dd765a55eeaad308" extends="sys_import_set_row" label="Activities" max_length="40" name="x_1734405_collec_1_activities" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Notes" label="Notes" max_length="43" name="u_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Vehicle Number" label="Vehicle Number" max_length="40" name="u_vehicle_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Transaction ID" label="Transaction ID" max_length="40" name="u_transaction_id" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Activity Type" label="Activity Type" max_length="40" name="u_activity_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Activity Date" label="Activity Date" max_length="40" name="u_activity_date" type="string"/>
+    </element>
+</database>

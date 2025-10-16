@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="crossing_time" label="Crossing Time" language="en" table="x_1734405_collec_1_vehicle_toll_transcation">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>crossing_time</element>
+            <help/>
+            <hint/>
+            <label>Crossing Time</label>
+            <language>en</language>
+            <name>x_1734405_collec_1_vehicle_toll_transcation</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-23 12:42:17</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Crossing Time</sys_name>
+            <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+            <sys_update_name>sys_documentation_x_1734405_collec_1_vehicle_toll_transcation_crossing_time_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-23 12:42:18</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

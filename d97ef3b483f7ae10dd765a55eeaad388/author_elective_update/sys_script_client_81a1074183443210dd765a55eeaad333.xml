@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>vehicle_owner</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Auto Populate vehicle num</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue == '' || newValue == oldValue) {
+        return;
+    }
+
+    g_form.setValue('vehicle_number', '');
+
+    g_form.getReference('vehicle_owner', function(owner) {
+        if (owner && owner.vehicle_number) {
+            g_form.setValue('vehicle_number', owner.vehicle_number);
+        }
+    });
+}
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 09:47:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>81a1074183443210dd765a55eeaad333</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Auto Populate vehicle num</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_script_client_81a1074183443210dd765a55eeaad333</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 09:53:18</sys_updated_on>
+        <table>x_1734405_collec_1_toll_transaction_case</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_script_client_81a1074183443210dd765a55eeaad333</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;vehicle_owner&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Auto Populate vehicle num&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue == '' || newValue == oldValue) {
+        return;
+    }
+
+    g_form.setValue('vehicle_number', '');
+
+    g_form.getReference('vehicle_owner', function(owner) {
+        if (owner &amp;&amp; owner.vehicle_number) {
+            g_form.setValue('vehicle_number', owner.vehicle_number);
+        }
+    });
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-16 09:47:08&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;81a1074183443210dd765a55eeaad333&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;Auto Populate vehicle num&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Collections  " source="x_1734405_collec_1"&gt;d97ef3b483f7ae10dd765a55eeaad388&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Collections  "&gt;d97ef3b483f7ae10dd765a55eeaad388&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_81a1074183443210dd765a55eeaad333&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-16 09:53:18&lt;/sys_updated_on&gt;&lt;table&gt;x_1734405_collec_1_toll_transaction_case&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1044644270</payload_hash>
+        <record_name>Auto Populate vehicle num</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-16 09:53:18</sys_created_on>
+        <sys_id>7b64cfc183443210dd765a55eeaad377</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19951f163190000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 09:53:18</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>3364cfc16144321037ab9933cda2b377</update_guid>
+        <update_guid_history>3364cfc16144321037ab9933cda2b377:1044644270,151307418b443210e885a9c89158e449:1244007978,29038f01fc4432104000119474d911ef:1965381760</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-17 05:53:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>61cf1aa4d02540d0a953061690e9ad04</sys_id>
+        <sys_metadata>81a1074183443210dd765a55eeaad333</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Auto Populate vehicle num</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent display_value="">d7e90bb8830c3210dd765a55eeaad3d5</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_script_client_81a1074183443210dd765a55eeaad333</sys_update_name>
+        <sys_update_version display_value="sys_script_client_81a1074183443210dd765a55eeaad333">7b64cfc183443210dd765a55eeaad377</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-17 05:53:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

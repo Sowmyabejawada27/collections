@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0a85b00483547610dd765a55eeaad33c" label="Toll Collection Case" max_length="40" name="x_1734405_collec_1_toll_collection_case" type="collection">
+        <element display="true" label="Vehicle Number" max_length="32" name="vehicle_number" reference="x_1734405_collec_1_vehicle_owners" type="reference"/>
+        <element label="Vehicle Owner Name" max_length="40" name="vehicle_owner_name" type="string"/>
+        <element label="Notes" max_length="200" name="notes" type="string"/>
+        <element choice="3" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Escalated to Legal" sequence="5" value="escalated_to_legal"/>
+                <element inactive_on_update="false" label="Contacted" sequence="1" value="contacted"/>
+                <element inactive_on_update="false" label="New" sequence="0" value="new"/>
+                <element inactive_on_update="false" label="Follow-up" sequence="2" value="follow_up"/>
+                <element inactive_on_update="false" label="Written Off" sequence="6" value="written_off"/>
+                <element inactive_on_update="false" label="Payment Plan" sequence="3" value="payment_plan"/>
+                <element inactive_on_update="false" label="Settled" sequence="7" value="settled"/>
+                <element inactive_on_update="false" label="Partially Paid" sequence="4" value="partially_paid"/>
+            </choice>
+        </element>
+        <element label="Total Amount Due" max_length="40" name="total_amount_due" type="currency"/>
+        <element default="0" label="Notification Count" max_length="40" name="notification_count" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Case ID" max_length="40" name="number" type="string"/>
+        <element label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="vehicle_number"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="" section_id="22c15d6a83732210dd765a55eeaad365" sys_domain="global" table="x_1734405_collec_1_customer" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>customer_id</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>edec0efa83732210dd765a55eeaad3b8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>65ec0efa83732210dd765a55eeaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>full_name</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>e9ec0efa83732210dd765a55eeaad3b9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>gender</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>61ec0efa83732210dd765a55eeaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>phone</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>e5ec0efa83732210dd765a55eeaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>6dec0efa83732210dd765a55eeaad3ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>account_no</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>e1ec0efa83732210dd765a55eeaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>current_balance</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>69ec0efa83732210dd765a55eeaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>email</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>edec0efa83732210dd765a55eeaad3bb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>income</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>65ec0efa83732210dd765a55eeaad3bc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>age</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+            <sys_id>e9ec0efa83732210dd765a55eeaad3bc</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption/>
+            <header>false</header>
+            <name>x_1734405_collec_1_customer</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-08 07:07:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>22c15d6a83732210dd765a55eeaad365</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1734405_collec_1_customer</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+            <sys_update_name>sys_ui_section_22c15d6a83732210dd765a55eeaad365</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-08 07:07:36</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</application>
+        <file_path/>
+        <instance_id>5e782130ffb4ae54c812f8e4fc4fd9a0</instance_id>
+        <instance_name>dev319220</instance_name>
+        <name>sys_ui_section_22c15d6a83732210dd765a55eeaad365</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="22c15d6a83732210dd765a55eeaad365" sys_domain="global" table="x_1734405_collec_1_customer" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>customer_id</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>edec0efa83732210dd765a55eeaad3b8</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>status</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>65ec0efa83732210dd765a55eeaad3b9</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>full_name</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>e9ec0efa83732210dd765a55eeaad3b9</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>gender</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>61ec0efa83732210dd765a55eeaad3ba</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>phone</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>e5ec0efa83732210dd765a55eeaad3ba</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>5</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>6dec0efa83732210dd765a55eeaad3ba</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>account_no</element><position>6</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>e1ec0efa83732210dd765a55eeaad3bb</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>current_balance</element><position>7</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>69ec0efa83732210dd765a55eeaad3bb</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>email</element><position>8</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>edec0efa83732210dd765a55eeaad3bb</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>income</element><position>9</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>65ec0efa83732210dd765a55eeaad3bc</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>age</element><position>10</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-09 06:04:19</sys_created_on><sys_id>e9ec0efa83732210dd765a55eeaad3bc</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_1734405_collec_1_customer" sys_domain="global" view="Default view">22c15d6a83732210dd765a55eeaad365</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-09 06:04:19</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_1734405_collec_1_customer</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-08 07:07:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>22c15d6a83732210dd765a55eeaad365</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1734405_collec_1_customer</sys_name><sys_overrides/><sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package><sys_policy/><sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope><sys_update_name>sys_ui_section_22c15d6a83732210dd765a55eeaad365</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-08 07:07:36</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-539956838</payload_hash>
+        <record_name>Customer</record_name>
+        <reverted_from/>
+        <source>597e37b483f7ae10dd765a55eeaad315</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 06:04:19</sys_created_on>
+        <sys_id>adec0efa83732210dd765a55eeaad3cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1992d133e530000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 06:04:19</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>25ec0efa147322107f747cb678a676cb</update_guid>
+        <update_guid_history>25ec0efa147322107f747cb678a676cb:-539956838,0d37d1ea53b3221085ba1a8421cc831c:1025042107,eec115260fb32210060894412c212db0:1447101528,6ec11526d7b322102900f6f6a6c3c6ae:-398036445</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-09 08:54:04</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>3475b7575da8407c9189419b8cd499e4</sys_id>
+        <sys_metadata>22c15d6a83732210dd765a55eeaad365</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1734405_collec_1_customer</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_parent display_value="">f1c1d12683b32210dd765a55eeaad3ca</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_scope_delete display_value="">0885106f83f248b5819433c1ba280759</sys_scope_delete>
+        <sys_update_name>sys_ui_section_22c15d6a83732210dd765a55eeaad365</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_22c15d6a83732210dd765a55eeaad365">adec0efa83732210dd765a55eeaad3cb</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-09 08:54:04</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_page">
+    <sys_ui_page action="INSERT_OR_UPDATE">
+        <category>general</category>
+        <client_script/>
+        <description/>
+        <direct>false</direct>
+        <endpoint>x_1734405_collec_1_Toll_Transaction_History.do</endpoint>
+        <html><![CDATA[<j:jelly trim="false" xmlns:j="jelly:core" xmlns:g="glide" xmlns:g2="glide2">
+  <g2:evaluate>
+    var recordSysId = gs.getParameter('sys_id');
+    var tableName = gs.getParameter('table');
+    var auditGR = new GlideRecord('sys_audit');
+    auditGR.addQuery('documentkey', recordSysId);
+    auditGR.addQuery('tablename', tableName);
+    auditGR.orderByDesc('sys_created_on');
+    auditGR.query();
+  </g2:evaluate>
+  <h2 style="text-align:center;">Toll Debt Transaction Case History</h2>
+  <table border="1" style="width:100%; border-collapse:collapse;">
+    <tr>
+      <th>Field</th>
+      <th>Old Value</th>
+      <th>New Value</th>
+      <th>Date Changed</th>
+    </tr>
+    <g2:evaluate>
+      if(!auditGR.hasNext()) {
+        write('<tr><td colspan="4" style="text-align:center;">No audit history found for this record.</td></tr>');
+      }
+      while(auditGR.next()) {
+        var oldValue = auditGR.oldvalue ? auditGR.oldvalue.toString() : '';
+        var newValue = auditGR.newvalue ? auditGR.newvalue.toString() : '';
+        write('<tr>' +
+              '<td>' + auditGR.fieldname + '</td>' +
+              '<td>' + oldValue + '</td>' +
+              '<td>' + newValue + '</td>' +
+              '<td>' + auditGR.sys_created_on.getDisplayValue() + '</td>' +
+              '</tr>');
+      }
+    </g2:evaluate>
+  </table>
+</j:jelly>
+]]></html>
+        <name>Toll_Transaction_History</name>
+        <processing_script/>
+        <sys_class_name>sys_ui_page</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-22 12:53:35</sys_created_on>
+        <sys_id>529666c783483210dd765a55eeaad3a4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Toll_Transaction_History</sys_name>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_ui_page_529666c783483210dd765a55eeaad3a4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-22 12:57:47</sys_updated_on>
+    </sys_ui_page>
+</record_update>

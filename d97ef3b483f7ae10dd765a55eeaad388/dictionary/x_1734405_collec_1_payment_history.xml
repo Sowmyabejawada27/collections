@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ccd8406383c4b210dd765a55eeaad319" label="Payment History" max_length="40" name="x_1734405_collec_1_payment_history" type="collection">
+        <element label="Vehicle Number" max_length="40" name="vehicle_number" type="string"/>
+        <element label="Field reference" max_length="32" name="field_reference" reference="x_1734405_collec_1_toll_collection_case" type="reference"/>
+        <element choice="3" label="Payment Method" max_length="40" name="payment_method" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Debit Card" sequence="2" value="debit_card"/>
+                <element inactive_on_update="false" label="Credit Card" sequence="0" value="credit_card"/>
+                <element inactive_on_update="false" label="EZ-Pass Tag" sequence="1" value="ez_pass_tag"/>
+            </choice>
+        </element>
+        <element label="Amount" max_length="40" name="amount" type="currency"/>
+        <element choice="3" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Success" sequence="0" value="success"/>
+                <element inactive_on_update="false" label="Failed" sequence="1" value="failed"/>
+            </choice>
+        </element>
+        <element label="Date" max_length="40" name="date" type="glide_date_time"/>
+        <element label="Transaction ID" max_length="40" name="transaction_id" type="string"/>
+        <index name="index">
+            <element name="field_reference"/>
+        </index>
+    </element>
+</database>

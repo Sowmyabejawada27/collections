@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1734405_collec_1_vehicle_toll_transcation</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Update or create vehicle owner</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null*/) {
+  gs.info(']]>🚦<![CDATA[ Business Rule triggered for vehicle: ' + current.vehicle_number);
+
+  var vehicleNumber = current.vehicle_number;
+  var rawAmount = current.amount + '';
+  var amount = 0;
+
+  // Parse amount safely
+  if (rawAmount.includes(';')) {
+    var parts = rawAmount.split(';');
+    amount = parseFloat(parts[1]) || 0;
+  } else {
+    amount = parseFloat(rawAmount) || 0;
+  }
+
+  gs.info(']]>💰<![CDATA[ Parsed transaction amount: ' + amount);
+
+  var ownerGR = new GlideRecord('x_1734405_collec_1_vehicle_owners');
+  ownerGR.addQuery('vehicle_number', vehicleNumber);
+  ownerGR.query();
+
+  if (ownerGR.next()) {
+    var total_amount = parseFloat(ownerGR.total_amount || 0);
+    ownerGR.total_amount = total_amount + amount;
+    ownerGR.update();
+    gs.info('✅ Owner record updated: ' + vehicleNumber + ' | New total: ' + ownerGR.total_amount);
+  } else {
+    var newOwner = new GlideRecord('x_1734405_collec_1_vehicle_owners');
+    newOwner.initialize();
+
+    // Copy all relevant fields from transaction to owner
+    newOwner.vehicle_number = current.vehicle_number;
+    newOwner.owner_name = current.vehicle_owner_name;
+    newOwner.vehicle_type = current.vehicle_type;
+    newOwner.total_amount = amount;
+
+    // ✅ Ensure these fields exist and are correctly named
+    newOwner.email = current.email;
+    newOwner.phone_number = current.phone_number;
+    newOwner.registered_state = current.registered_state;
+    newOwner.address = current.address; // Make sure 'address' exists in both tables
+
+    newOwner.insert();
+    gs.info(']]>🆕<![CDATA[ New owner record created: ' + vehicleNumber + ' | Initial total: ' + amount);
+  }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 10:10:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e27fccff830cf210dd765a55eeaad3aa</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_name>Update or create vehicle owner</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Collections  " source="x_1734405_collec_1">d97ef3b483f7ae10dd765a55eeaad388</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Collections  ">d97ef3b483f7ae10dd765a55eeaad388</sys_scope>
+        <sys_update_name>sys_script_e27fccff830cf210dd765a55eeaad3aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 05:44:34</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=e27fccff830cf210dd765a55eeaad3aa"/>
+</record_update>
